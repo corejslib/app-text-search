@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.2.39 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [21eaaba](https://github.com/corejslib/app-text-search/commit/21eaaba); 👬 zdm)
+
+Compare with the previous release: [v2.2.38...v2.2.39](https://github.com/corejslib/app-text-search/compare/v2.2.38...v2.2.39)
+
 ### v2.2.38 (2026-11-21)
 
 **Code refactoring**:
